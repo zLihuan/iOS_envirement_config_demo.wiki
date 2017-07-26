@@ -23,7 +23,7 @@ Const NSString *baseURL = @"https://www.example2.com"
 
 6、finally import the NSObject+Category.h file to the .pch file in your project,and you can access the different value when you choose the different scheme of your project.
 
-
+you can see the example in the demo.
 
 
 
